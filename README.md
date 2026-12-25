@@ -230,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/shashankp89/DSA/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/shashankp89/DSA/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/shashankp89/DSA/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/shashankp89/DSA/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/shashankp89/DSA/tree/master/0509-fibonacci-number) |
 | [0810-chalkboard-xor-game](https://github.com/shashankp89/DSA/tree/master/0810-chalkboard-xor-game) |
 | [0836-rectangle-overlap](https://github.com/shashankp89/DSA/tree/master/0836-rectangle-overlap) |
@@ -635,6 +636,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/shashankp89/DSA/tree/master/0319-bulb-switcher) |
 | [0810-chalkboard-xor-game](https://github.com/shashankp89/DSA/tree/master/0810-chalkboard-xor-game) |
 ## Impartial Game
 |  |
