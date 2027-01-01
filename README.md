@@ -677,6 +677,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/shashankp89/DSA/tree/master/0847-shortest-path-visiting-all-nodes) |
+| [1791-find-center-of-star-graph](https://github.com/shashankp89/DSA/tree/master/1791-find-center-of-star-graph) |
 | [2097-valid-arrangement-of-pairs](https://github.com/shashankp89/DSA/tree/master/2097-valid-arrangement-of-pairs) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/shashankp89/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Bitmask
